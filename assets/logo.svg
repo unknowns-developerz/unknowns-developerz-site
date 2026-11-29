@@ -1,13 +1,1 @@
-<svg width="88" height="88" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="g" x1="12" y1="10" x2="76" y2="78" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#67F7FF"/>
-      <stop offset="0.55" stop-color="#11D6E5"/>
-      <stop offset="1" stop-color="#1594FF"/>
-    </linearGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <rect x="2" y="2" width="84" height="84" rx="22" fill="#041217" stroke="#0F7685" stroke-width="2"/>
-  <path d="M24 20v29c0 11 7 18 18 18 8.5 0 14-3.5 18-9" stroke="url(#g)" stroke-width="9" stroke-linecap="round" filter="url(#glow)"/>
-  <path d="M47 20v22h8c7 0 12 5 12 12 0 7-5 12-12 12h-9" stroke="url(#g)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none"><defs><linearGradient id="g" x1="40" y1="25" x2="216" y2="230" gradientUnits="userSpaceOnUse"><stop stop-color="#a9c9ff"/><stop offset=".5" stop-color="#60eac5"/><stop offset="1" stop-color="#2db4eb"/></linearGradient></defs><rect x="12" y="12" width="232" height="232" rx="55" fill="#101c29"/><path d="M128 25L218 77V179L128 231L38 179V77Z" stroke="url(#g)" stroke-width="8" stroke-linejoin="round"/><path d="M74 82V145Q74 180 110 180Q146 180 146 145V82" stroke="#eff8ff" stroke-width="15" stroke-linecap="round"/><path d="M163 82H174Q201 82 201 113V145Q201 180 163 180H154" stroke="url(#g)" stroke-width="15" stroke-linecap="round"/><path d="M58 65L68 59M198 197L188 203" stroke="#60eac5" stroke-width="5" stroke-linecap="round"/></svg>

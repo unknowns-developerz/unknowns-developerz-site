@@ -399,3 +399,5 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 /* Studio product identity — legacy policy and support layouts */
 .legacy-product{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.legacy-product .product-icon{width:64px;height:64px;object-fit:cover;border-radius:16px;flex:none}.legacy-product h1{flex:1;min-width:0}@media(max-width:520px){.legacy-product .product-icon{width:44px;height:44px}.legacy-product{gap:12px}}
+
+.site-header .brand img,.footer-brand img{object-fit:cover;border-radius:9px}
